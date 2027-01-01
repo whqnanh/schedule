@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.schedule-sync.json
+.DS_Store
+*.log
